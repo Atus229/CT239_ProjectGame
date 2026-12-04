@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.Data.ItemData
   itemID: ITEM_10
   itemName: Sofa goc chu L
-  itemIcon: {fileID: 4164707830771264755, guid: c5b6c4f580d8f2d4b8bceb5352f53015, type: 3}
+  itemIcon: {fileID: 1847204365691881081, guid: a46ee02659720ae4b93af68373fde2a4, type: 3}
   width: 3
   height: 2
   shapeSerialized: 010000010101
