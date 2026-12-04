@@ -5,6 +5,9 @@ using _Project.Scripts.Data;
 
 namespace _Project.Scripts.Ui
 {
+    /// <summary>
+    /// Điều phối luồng UI sau khi giao hàng: hiển thị kết quả đơn, tổng kết ngày và cửa hàng nâng cấp.
+    /// </summary>
     public class PackingResultCoordinator : MonoBehaviour
     {
         [Header("UI Panels")]
@@ -157,13 +160,10 @@ namespace _Project.Scripts.Ui
                 float tMin = JobEconomyManager.Instance != null ? JobEconomyManager.Instance.TimeMin : 40f;
                 if (tMin > 0)
                 {
-                    Debug.Log("<color=#FFA500>[PackingResultCoordinator] Scene Test: Không có DayManager -> Trigger kết thúc ngày!</color>");
                     TriggerEndDay();
                     return;
                 }
             }
-
-            Debug.Log("[PackingResultCoordinator] Đã đóng OrderResultUI. Quỹ ngày vẫn còn, sẵn sàng cho đơn tiếp theo.");
         }
 
         /// <summary>
@@ -202,8 +202,6 @@ namespace _Project.Scripts.Ui
             {
                 daySummaryUI.Close();
             }
-
-            Debug.Log("[PackingResultCoordinator] Bắt đầu ngày mới!");
         }
 
         private void TriggerEndDay()

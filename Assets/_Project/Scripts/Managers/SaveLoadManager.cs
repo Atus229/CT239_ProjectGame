@@ -7,6 +7,9 @@ using UnityEngine;
 
 namespace _Project.Scripts.Managers
 {
+    /// <summary>
+    /// Quản lý lưu và tải tiến trình người chơi (ngày, vàng, sao, nâng cấp) dưới dạng JSON tại Application.persistentDataPath.
+    /// </summary>
     public sealed class SaveLoadManager : MonoBehaviour
     {
         public static SaveLoadManager Instance { get; private set; }
@@ -123,7 +126,6 @@ namespace _Project.Scripts.Managers
                 if (File.Exists(SavePath))
                 {
                     File.Delete(SavePath);
-                    Debug.Log("[SaveLoadManager] Đã xóa file PlayerData.json thành công.");
                 }
             }
             catch (Exception e)

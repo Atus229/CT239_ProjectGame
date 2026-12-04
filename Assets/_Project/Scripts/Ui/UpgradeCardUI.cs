@@ -7,6 +7,9 @@ using TMPro;
 
 namespace _Project.Scripts.Ui
 {
+    /// <summary>
+    /// Hiển thị thông tin một gói nâng cấp (tên, cấp độ, giá) và xử lý sự kiện bấm mua.
+    /// </summary>
     public class UpgradeCardUI : MonoBehaviour
     {
         [Header("UI Components")]
@@ -146,7 +149,6 @@ namespace _Project.Scripts.Ui
             }
 
             onBuyClickAction?.Invoke();
-            Debug.Log($"<color=green>[UpgradeCardUI]</color> Đã bấm mua {txtName?.text}!");
         }
     }
 }

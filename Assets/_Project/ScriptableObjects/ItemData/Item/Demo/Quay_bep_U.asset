@@ -19,5 +19,5 @@ MonoBehaviour:
   height: 2
   shapeSerialized: 010001010101
   value: 90
-  handlingTime: 25
+  handlingTime: 15
   isFragile: 0

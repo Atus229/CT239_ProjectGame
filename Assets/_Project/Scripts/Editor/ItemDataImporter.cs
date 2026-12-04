@@ -11,6 +11,9 @@ using UnityEngine;
 
 namespace _Project.Scripts.Editor
 {
+    /// <summary>
+    /// Editor tool nhập hàng loạt ItemData và điều kiện JobData từ file Assets/_Project/Data/Items.csv.
+    /// </summary>
     public static class ItemDataImporter
     {
         private const string CsvPath = "Assets/_Project/Data/Items.csv";

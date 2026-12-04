@@ -6,6 +6,9 @@ using UnityEngine.UI;
 
 namespace _Project.Scripts.Ui
 {
+    /// <summary>
+    /// Popup tạm dừng game (điều chỉnh Time.timeScale), hỗ trợ tiếp tục, về Menu hoặc thoát.
+    /// </summary>
     public class PausePopupUI : MonoBehaviour
     {
         public static PausePopupUI Instance { get; private set; }
@@ -119,7 +122,6 @@ namespace _Project.Scripts.Ui
             SetVisible(true);
             SyncAudioSliders();
             AudioManager.Instance?.PlayButtonClick();
-            Debug.Log("[PausePopupUI] Game đã TẠM DỪNG (TimeScale = 0).");
         }
 
         public void ResumeGame()
@@ -130,7 +132,6 @@ namespace _Project.Scripts.Ui
             PlayerPrefs.Save();
             SetVisible(false);
             AudioManager.Instance?.PlayButtonClick();
-            Debug.Log("[PausePopupUI] Game đã TIẾP TỤC (TimeScale = 1).");
         }
 
         private void SetVisible(bool visible)
@@ -183,7 +184,6 @@ namespace _Project.Scripts.Ui
             Time.timeScale = 1f;
             PlayerPrefs.Save();
             AudioManager.Instance?.PlayButtonClick();
-            Debug.Log("[PauseMenu] Đang thoát game...");
 
 #if UNITY_EDITOR
             UnityEditor.EditorApplication.isPlaying = false;

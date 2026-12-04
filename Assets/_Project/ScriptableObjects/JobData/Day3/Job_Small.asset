@@ -22,11 +22,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d9515c8b13c84284a9a086a60281bd1f, type: 2}
   - {fileID: 11400000, guid: 295615b1510813d4493a15d29c80c1d5, type: 2}
   - {fileID: 11400000, guid: 595495a5f19d8554baa7b06409b432b8, type: 2}
-  - {fileID: 11400000, guid: 21bf8e7d3e90d2647ac404f45efbf7fc, type: 2}
+  - {fileID: 11400000, guid: 922ced7a7238f4540b50afbf26934ca1, type: 2}
   - {fileID: 11400000, guid: c461ee44a0f83d74386b9acab2724fce, type: 2}
   - {fileID: 11400000, guid: 28902dca2a8f1374093909ef25bed8c7, type: 2}
   - {fileID: 11400000, guid: 5dc1caf5f219fb748a4a987a832f5b52, type: 2}
   rewardMultiplier: 1
-  requiredMinGold: 0
-  requiredItem: {fileID: 0}
+  requiredMinGold: 180
+  requiredItem: {fileID: 11400000, guid: d9515c8b13c84284a9a086a60281bd1f, type: 2}
   requiredStars: 0

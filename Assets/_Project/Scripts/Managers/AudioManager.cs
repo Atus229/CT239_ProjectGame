@@ -3,6 +3,9 @@ using UnityEngine;
 
 namespace _Project.Scripts.Managers
 {
+    /// <summary>
+    /// Singleton giữ xuyên suốt các Scene, quản lý nhạc nền (BGM), hiệu ứng (SFX) và lưu mức âm lượng bằng PlayerPrefs.
+    /// </summary>
     [DefaultExecutionOrder(-90)]
     public class AudioManager : MonoBehaviour
     {

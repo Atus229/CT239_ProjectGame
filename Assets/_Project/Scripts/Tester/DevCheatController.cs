@@ -59,12 +59,6 @@ namespace _Project.Scripts.Tester
             {
                 CheatMaxAllUpgrades();
             }
-
-            // Số 7: Nhảy thẳng tới Ngày 7
-            if (Keyboard.current.digit7Key.wasPressedThisFrame || Keyboard.current.numpad7Key.wasPressedThisFrame)
-            {
-                CheatJumpToDay7();
-            }
         }
 
         public void CheatAddMoney(int amount)
@@ -115,14 +109,7 @@ namespace _Project.Scripts.Tester
             }
             Debug.Log("<color=green><b>[DEV CHEAT] ĐÃ MỞ KHÓA TẤT CẢ NÂNG CẤP CẤP TỐI ĐA (Thùng xe, Quỹ giờ)!</b></color>");
         }
-
-        public void CheatJumpToDay7()
-        {
-            if (DayManager.Instance != null)
-            {
-                DayManager.Instance.TestJumpToDay7();
-            }
-        }
+        
 
         private void OnGUI()
         {
