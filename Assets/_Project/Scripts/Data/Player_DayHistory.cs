@@ -4,7 +4,7 @@ using UnityEngine;
 namespace _Project.Scripts.Data
 {
     [Serializable]
-    public struct DayHistoryRecord
+    public struct Player_DayHistory
     {
         public int dayIndex;
         public int jobsCompleted;
@@ -24,7 +24,7 @@ namespace _Project.Scripts.Data
             set => averageRating = value;
         }
         
-        public DayHistoryRecord(int dayIndex, int jobsCompleted, int revenue, float averageRating, float usedTime = 0f)
+        public Player_DayHistory(int dayIndex, int jobsCompleted, int revenue, float averageRating, float usedTime = 0f)
         {
             this.dayIndex = dayIndex;
             this.jobsCompleted = jobsCompleted;

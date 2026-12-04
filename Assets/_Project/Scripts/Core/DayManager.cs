@@ -52,8 +52,8 @@ namespace _Project.Scripts.Core
         public List<JobData> activeJobsOnBoard = new List<JobData>();
         
         //Danh sách lưu lịch sử các ngày
-        private readonly List<DayHistoryRecord> allDaysHistory = new List<DayHistoryRecord>();
-        public List<DayHistoryRecord> AllDaysHistory => allDaysHistory;
+        private readonly List<Player_DayHistory> allDaysHistory = new List<Player_DayHistory>();
+        public List<Player_DayHistory> AllDaysHistory => allDaysHistory;
 
         private void Awake()
         {
@@ -101,7 +101,7 @@ namespace _Project.Scripts.Core
             if (Instance == this) Instance = null;
         }
 
-        internal void RestoreProgress(int dayIndex, int gold, List<DayHistoryRecord> history = null)
+        internal void RestoreProgress(int dayIndex, int gold, List<Player_DayHistory> history = null)
         {
             PlayerGold = gold;
             bonusTimeBudgetFromUpgrade = UpgradeManager.Instance.GetBonusDayTimeBudget();
@@ -249,7 +249,7 @@ namespace _Project.Scripts.Core
             
             float avgStars = completedJobsCount > 0 ? (float)totalStarsInDay / completedJobsCount : 0f;
 
-            DayHistoryRecord record = new DayHistoryRecord
+            Player_DayHistory record = new Player_DayHistory
             {
                 dayIndex = currentDayIndex,
                 jobsCompleted = completedJobsCount,

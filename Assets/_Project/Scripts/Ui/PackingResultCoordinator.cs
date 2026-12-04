@@ -215,7 +215,7 @@ namespace _Project.Scripts.Ui
             else
             {
                 // Fallback nếu trong Scene chưa có DayManager: tạo mock record để test giao diện
-                DayHistoryRecord mockRecord = new DayHistoryRecord
+                Player_DayHistory mock = new Player_DayHistory
                 {
                     dayIndex = 1,
                     jobsCompleted = 1,
@@ -223,7 +223,7 @@ namespace _Project.Scripts.Ui
                     averageStars = lastJobResult.Stars,
                     usedTime = lastJobResult.TotalJobTime
                 };
-                EventBus.Publish(new GameEvent.DayEndedEvent(mockRecord));
+                EventBus.Publish(new GameEvent.DayEndedEvent(mock));
             }
         }
 

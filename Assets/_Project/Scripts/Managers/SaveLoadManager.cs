@@ -11,7 +11,7 @@ namespace _Project.Scripts.Managers
     {
         public static SaveLoadManager Instance { get; private set; }
 
-        public static string SavePath => Path.Combine(Application.persistentDataPath, "savegame.json");
+        public static string SavePath => Path.Combine(Application.persistentDataPath, "PlayerData.json");
 
         private void Awake()
         {
@@ -44,14 +44,14 @@ namespace _Project.Scripts.Managers
                 return true;
             }
 
-            var snapshot = new GameSaveData
+            var snapshot = new PlayerData
             {
                 currentDayIndex = Mathf.Clamp(day.CurrentDayIndex + 1, 1, 7),
                 playerGold = day.PlayerGold,
                 unlockedUpgradeIDs = new List<int>(),
                 playerUpgrades = upgrades.ExportPlayerUpgrades(),
                 
-                daysHistory = new List<DayHistoryRecord>(day.AllDaysHistory)
+                daysHistory = new List<Player_DayHistory>(day.AllDaysHistory)
             };
             snapshot.playerUpgrades.RemoveAll(record => record.CurrentLevel == 0);
             foreach (var record in snapshot.playerUpgrades)
@@ -75,7 +75,7 @@ namespace _Project.Scripts.Managers
             var upgrades = UpgradeManager.Instance;
             if (day == null || upgrades == null || day.CurrentDayIndex > 0) return false;
 
-            GameSaveData snapshot;
+            PlayerData snapshot;
             try
             {
                 snapshot = ReadSnapshot(SavePath);
@@ -123,7 +123,7 @@ namespace _Project.Scripts.Managers
                 if (File.Exists(SavePath))
                 {
                     File.Delete(SavePath);
-                    Debug.Log("[SaveLoadManager] Đã xóa file savegame.json thành công.");
+                    Debug.Log("[SaveLoadManager] Đã xóa file PlayerData.json thành công.");
                 }
             }
             catch (Exception e)
@@ -132,7 +132,7 @@ namespace _Project.Scripts.Managers
             }
         }
 
-        private static GameSaveData ReadSnapshot(string path)
+        private static PlayerData ReadSnapshot(string path)
         {
             string json;
             try
@@ -148,7 +148,7 @@ namespace _Project.Scripts.Managers
                 return null;
             }
 
-            var snapshot = JsonUtility.FromJson<GameSaveData>(json);
+            var snapshot = JsonUtility.FromJson<PlayerData>(json);
             if (snapshot == null || snapshot.currentDayIndex < 1 || snapshot.currentDayIndex == int.MaxValue ||
                 snapshot.playerGold < 0 || snapshot.playerUpgrades == null || snapshot.unlockedUpgradeIDs == null)
                 throw new InvalidDataException("Thiếu dữ liệu bắt buộc hoặc giá trị không hợp lệ.");
@@ -166,7 +166,7 @@ namespace _Project.Scripts.Managers
             return snapshot;
         }
 
-        private static void WriteSnapshot(string path, GameSaveData snapshot)
+        private static void WriteSnapshot(string path, PlayerData snapshot)
         {
             Directory.CreateDirectory(Path.GetDirectoryName(path));
             string temporaryPath = path + ".tmp";
