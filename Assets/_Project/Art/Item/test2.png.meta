@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bdb1cdaf964590041b209390d8342ef6
+guid: a46ee02659720ae4b93af68373fde2a4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -335627050445670057
-    second: apartment_kitchen_appliances_television_flat_01_0
+      213: 1847204365691881081
+    second: "Ch\u01B0a c\xF3 t\xEAn (711 x 2048 px) (1080 x 1960 px) (1)_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -48,7 +48,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -126,23 +126,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: apartment_kitchen_appliances_television_flat_01_0
+      name: test2
       rect:
         serializedVersion: 2
-        x: 15
-        y: 15
-        width: 214
-        height: 207
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 184
+        y: 720
+        width: 767
+        height: 536
+      alignment: 9
+      pivot: {x: 0.4999999, y: 0.5027855}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7597c21d9fc975bf0800000000000000
-      internalID: -335627050445670057
+      spriteID: 9768d9c659692a910800000000000000
+      internalID: 1847204365691881081
       vertices: []
       indices: 
       edges: []
@@ -151,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c6b1bf0d74fbcbc4e9afe61ed6222371
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      apartment_kitchen_appliances_television_flat_01_0: -335627050445670057
+      test2: 1847204365691881081
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

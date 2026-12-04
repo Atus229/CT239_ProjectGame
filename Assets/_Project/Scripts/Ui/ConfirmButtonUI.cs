@@ -6,6 +6,9 @@ using UnityEngine.UI;
 
 namespace _Project.Scripts.Ui
 {
+    /// <summary>
+    /// Nút xác nhận hoàn thành đơn hàng, kiểm tra số lượng vật phẩm và gửi kết quả sang JobEconomyManager.
+    /// </summary>
     [RequireComponent(typeof(Button))]
     public class ConfirmButtonUI : MonoBehaviour
     {
@@ -81,7 +84,6 @@ namespace _Project.Scripts.Ui
         {
             if (JobEconomyManager.Instance == null)
             {
-                Debug.Log("[ConfirmButtonUI] Không tìm thấy JobEconomyManager trong Scene!");
                 return;
             }
 
@@ -96,11 +98,6 @@ namespace _Project.Scripts.Ui
 
             // In kết quả ra màn hình Console với màu sắc trực quan
             string statusText = result.IsOnTime ? "<color=#00FF00>ĐÚNG HẠN</color>" : "<color=#FF0000>TRỄ HẠN</color>";
-            Debug.Log($"<b>[XÁC NHẬN VẬN CHUYỂN THÀNH CÔNG]</b>\n" +
-                      $"Trạng thái: {statusText}\n" +
-                      $"Tổng thời gian: <b>{result.TotalJobTime:F1}s</b>\n" +
-                      $"Đánh giá: <b>{result.Stars} SAO ⭐</b>\n" +
-                      $"Tiền thưởng nhận được: <b>{result.EarnedGold} VÀNG 💰</b>");
         }
     }
 }

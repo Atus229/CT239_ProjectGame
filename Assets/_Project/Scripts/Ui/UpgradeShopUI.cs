@@ -7,6 +7,9 @@ using TMPro;
 
 namespace _Project.Scripts.Ui
 {
+    /// <summary>
+    /// Giao diện cửa hàng nâng cấp cuối ngày, hiển thị danh sách UpgradeCardUI và số vàng hiện có.
+    /// </summary>
     public class UpgradeShopUI : MonoBehaviour
     {
         [Header("Canvas Group Controller")]
@@ -131,8 +134,6 @@ namespace _Project.Scripts.Ui
             canvasGroup.blocksRaycasts = true;
             canvasGroup.interactable = true;
             transform.SetAsLastSibling();
-
-            Debug.Log($"<color=cyan>[UpgradeShopUI]</color> Đã mở Cửa hàng Nâng cấp. Vàng khả dụng: ${currentGold}");
         }
 
         /// <summary>
@@ -144,7 +145,6 @@ namespace _Project.Scripts.Ui
             canvasGroup.alpha = 0f;
             canvasGroup.blocksRaycasts = false;
             canvasGroup.interactable = false;
-            Debug.Log("<color=yellow>[UpgradeShopUI]</color> Đã đóng Cửa hàng Nâng cấp.");
         }
 
         private void UpdateGoldUI()

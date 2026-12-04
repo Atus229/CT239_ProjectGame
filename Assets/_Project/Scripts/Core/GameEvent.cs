@@ -113,9 +113,9 @@ namespace _Project.Scripts.Core
 
         public struct DayEndedEvent
         {
-            public DayHistoryRecord record;
+            public Player_DayHistory record;
 
-            public DayEndedEvent(DayHistoryRecord record)
+            public DayEndedEvent(Player_DayHistory record)
             {
                 this.record = record;
             }

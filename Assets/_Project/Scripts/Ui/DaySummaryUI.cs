@@ -129,18 +129,18 @@ namespace _Project.Scripts.Ui
         {
             if (testInPlayMode)
             {
-                var mockHistory = new List<DayHistoryRecord>
+                var mockHistory = new List<Player_DayHistory>
                 {
-                    new DayHistoryRecord(10, 11, 800, 4.9f),
-                    new DayHistoryRecord(9, 10, 750, 4.8f),
-                    new DayHistoryRecord(8, 9, 700, 4.7f),
-                    new DayHistoryRecord(7, 8, 600, 4.7f),
-                    new DayHistoryRecord(6, 7, 550, 4.6f),
-                    new DayHistoryRecord(5, 6, 500, 4.5f),
-                    new DayHistoryRecord(4, 5, 450, 4.3f),
-                    new DayHistoryRecord(3, 4, 420, 4.2f),
-                    new DayHistoryRecord(2, 3, 310, 4.0f),
-                    new DayHistoryRecord(1, 2, 180, 3.5f)
+                    new Player_DayHistory(10, 11, 800, 4.9f),
+                    new Player_DayHistory(9, 10, 750, 4.8f),
+                    new Player_DayHistory(8, 9, 700, 4.7f),
+                    new Player_DayHistory(7, 8, 600, 4.7f),
+                    new Player_DayHistory(6, 7, 550, 4.6f),
+                    new Player_DayHistory(5, 6, 500, 4.5f),
+                    new Player_DayHistory(4, 5, 450, 4.3f),
+                    new Player_DayHistory(3, 4, 420, 4.2f),
+                    new Player_DayHistory(2, 3, 310, 4.0f),
+                    new Player_DayHistory(1, 2, 180, 3.5f)
                 };
 
                 DisplaySummary(testCurrentDay, testJobs, testRevenue, testRating, testUsedTimeNormalized, mockHistory);
@@ -163,7 +163,7 @@ namespace _Project.Scripts.Ui
             int dailyRevenue,
             float averageRating,
             float usedTimeNormalized,
-            List<DayHistoryRecord> previousDaysHistory = null)
+            List<Player_DayHistory> previousDaysHistory = null)
         {
             if (txtCurrentDayBadge != null)
                 txtCurrentDayBadge.text = $"Day {currentDay}";
@@ -214,7 +214,7 @@ namespace _Project.Scripts.Ui
             }
         }
 
-        private void PopulateHistory(List<DayHistoryRecord> history)
+        private void PopulateHistory(List<Player_DayHistory> history)
         {
             if (historyContainer == null) return;
 
@@ -271,7 +271,7 @@ namespace _Project.Scripts.Ui
             
             // Mặc định tắt dòng tổng tiền Ngày 7, chỉ khi tới Ngày 7 mới bật lên
             SetDay7SummaryActive(false);
-            DayHistoryRecord record = e.record;
+            Player_DayHistory record = e.record;
 
             // Điền các chỉ số text
             if (txtCurrentDayBadge != null)
@@ -470,7 +470,7 @@ namespace _Project.Scripts.Ui
     }
 
     // 2. Lấy danh sách lịch sử
-    List<DayHistoryRecord> history = DayManager.Instance != null ? DayManager.Instance.AllDaysHistory : null;
+    List<Player_DayHistory> history = DayManager.Instance != null ? DayManager.Instance.AllDaysHistory : null;
     
     // NẾU CHƯA CÓ LỊCH SỬ HOẶC VỪA TUA F3 CHƯA CÓ DOANH THU (0$):
     // Tự sinh 3 ngày mẫu để xem thử
@@ -485,11 +485,11 @@ namespace _Project.Scripts.Ui
 
     if (!hasValidRevenue)
     {
-        history = new List<DayHistoryRecord>
+        history = new List<Player_DayHistory>
         {
-            new DayHistoryRecord(1, 2, 220, 4.5f),
-            new DayHistoryRecord(2, 3, 480, 4.8f),
-            new DayHistoryRecord(3, 4, 750, 5.0f)
+            new Player_DayHistory(1, 2, 220, 4.5f),
+            new Player_DayHistory(2, 3, 480, 4.8f),
+            new Player_DayHistory(3, 4, 750, 5.0f)
         };
     }
 
@@ -668,7 +668,7 @@ namespace _Project.Scripts.Ui
             // Gán trực tiếp 5200$ vào DayManager để test đúng điều kiện
             if (DayManager.Instance != null) DayManager.Instance.PlayerGold = 5200;
 
-            DayHistoryRecord mock = new DayHistoryRecord(7, 3, 5200, 4.8f);
+            Player_DayHistory mock = new Player_DayHistory(7, 3, 5200, 4.8f);
             HandleDayEnded(new GameEvent.DayEndedEvent(mock));
         }
 
@@ -678,7 +678,7 @@ namespace _Project.Scripts.Ui
             // Gán 3800$ vào DayManager
             if (DayManager.Instance != null) DayManager.Instance.PlayerGold = 3800;
 
-            DayHistoryRecord mock = new DayHistoryRecord(7, 2, 3800, 3.5f);
+            Player_DayHistory mock = new Player_DayHistory(7, 2, 3800, 3.5f);
             HandleDayEnded(new GameEvent.DayEndedEvent(mock));
         }
 #endif

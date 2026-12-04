@@ -588,8 +588,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 3, y: -39.00006}
-  m_SizeDelta: {x: 0, y: 82}
+  m_AnchoredPosition: {x: -31, y: -39}
+  m_SizeDelta: {x: 174, y: 82}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &297239404
 MonoBehaviour:
@@ -2017,7 +2017,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7272878687896505273, guid: 5607fbd56f7682349aac24ea55c55a98, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 537
+      value: 671
       objectReference: {fileID: 0}
     - target: {fileID: 7272878687896505273, guid: 5607fbd56f7682349aac24ea55c55a98, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -2795,6 +2795,10 @@ PrefabInstance:
     - target: {fileID: 7965138217895122827, guid: eb7f221b163cc9445ae257f1fae69534, type: 3}
       propertyPath: m_Name
       value: ConfirmPopup
+      objectReference: {fileID: 0}
+    - target: {fileID: 7965138217895122827, guid: eb7f221b163cc9445ae257f1fae69534, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

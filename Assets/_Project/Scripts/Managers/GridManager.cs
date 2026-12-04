@@ -9,6 +9,9 @@ namespace _Project.Scripts.Core
 {
     public class GridManager : MonoBehaviour
     {
+        /// <summary>
+        /// Quản lý lưới thùng xe 2D: kiểm tra vùng hợp lệ, đặt/gỡ vật phẩm, xoay ma trận và mở rộng kích thước xe.
+        /// </summary>
         public static GridManager Instance { get; private set; }
 
         [SerializeField] private int columns = 4;
@@ -237,9 +240,6 @@ namespace _Project.Scripts.Core
 
             // Phát âm thanh 'cộp' gỗ khi đặt đồ vào xe thành công
             AudioManager.Instance?.PlayPlaceSuccess();
-
-            Debug.Log(
-                $"[GridManager] Đã xếp '{item.ItemName}' vào ô {startPos}. Số ô đã chiếm: {OccupiedCellCount}/{TotalCellCount}");
         }
 
         public void RemoveItem(ItemData item)
@@ -284,7 +284,6 @@ namespace _Project.Scripts.Core
 
             placedItemViews.Clear();
             ClearPlacementPreview();
-            Debug.Log("<color=green>[GridManager]</color> Đã làm sạch toàn bộ thùng xe và xóa các vật phẩm cũ.");
         }
 
         /// <summary>
@@ -512,7 +511,6 @@ namespace _Project.Scripts.Core
 
             // Bắn tin cho UI biết để vẽ thêm các ô Slot mới!
             EventBus.Publish(new GameEvent.GridSizeChangedEvent(columns, rows));
-            Debug.Log($"[GridManager] Đã mở rộng lưới xe: {oldCols}x{oldRows} -> {columns}x{rows}.");
         }
 
         private void OnUpgradePurchased(GameEvent.UpgradePurchasedEvent e)

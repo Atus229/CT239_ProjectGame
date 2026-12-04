@@ -6,6 +6,9 @@ using UnityEngine.UI;
 
 namespace _Project.Scripts.Ui
 {
+    /// <summary>
+    /// Popup cài đặt âm lượng BGM/SFX và nút xóa dữ liệu lưu để chơi lại từ Ngày 1.
+    /// </summary>
     public class SettingsPopupUI : MonoBehaviour
     {
         [Header("Audio Sliders")]
@@ -157,7 +160,6 @@ namespace _Project.Scripts.Ui
         private void ConfirmResetData()
         {
             AudioManager.Instance?.PlayButtonClick();
-            Debug.Log("[SettingsPopupUI] Đang xóa toàn bộ dữ liệu lưu (Reset Game về Ngày 1)...");
 
             _Project.Scripts.Managers.SaveLoadManager.DeleteSaveData();
             
@@ -183,8 +185,6 @@ namespace _Project.Scripts.Ui
             {
                 confirmResetModal.SetActive(false);
             }
-
-            Debug.Log("[SettingsPopupUI] Đã xóa dữ liệu thành công! Người chơi sẽ bắt đầu lại từ Ngày 1.");
         }
 
         private void CancelResetData()

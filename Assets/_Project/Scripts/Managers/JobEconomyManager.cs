@@ -7,6 +7,9 @@ using _Project.Scripts.Data;
 
 public class JobEconomyManager : MonoBehaviour
 {
+    /// <summary>
+    /// Tính toán thời gian xử lý, tổng giá trị đơn hàng hiện tại và chấm điểm sao (1-5) theo khung [TimeMin, TimeMax].
+    /// </summary>
     public static JobEconomyManager Instance { get; private set; }
 
     [Header("Rating Parameters")]

@@ -28,8 +28,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 595495a5f19d8554baa7b06409b432b8, type: 2}
   - {fileID: 11400000, guid: 21bf8e7d3e90d2647ac404f45efbf7fc, type: 2}
   - {fileID: 11400000, guid: c461ee44a0f83d74386b9acab2724fce, type: 2}
-  - {fileID: 11400000, guid: 9b50199de9e590043893da2a90f99432, type: 2}
-  - {fileID: 11400000, guid: 5dc1caf5f219fb748a4a987a832f5b52, type: 2}
+  - {fileID: 11400000, guid: d9515c8b13c84284a9a086a60281bd1f, type: 2}
+  - {fileID: 11400000, guid: a14cd38368a31cd4dbe4fbe2de0a527c, type: 2}
   rewardMultiplier: 1
   requiredMinGold: 150
   requiredItem: {fileID: 0}

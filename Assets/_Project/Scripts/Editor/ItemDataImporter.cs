@@ -11,10 +11,13 @@ using UnityEngine;
 
 namespace _Project.Scripts.Editor
 {
+    /// <summary>
+    /// Editor tool nhập hàng loạt ItemData và điều kiện JobData từ file Assets/_Project/Data/Items.csv.
+    /// </summary>
     public static class ItemDataImporter
     {
         private const string CsvPath = "Assets/_Project/Data/Items.csv";
-        private const string ItemFolder = "Assets/_Project/ScriptableObjects/ItemData/Item";
+        private const string ItemFolder = "Assets/_Project/ScriptableObjects/ItemData/DemoImport";
         private const string JobFolder = "Assets/_Project/ScriptableObjects/JobData";
         private static readonly string[] Columns =
         {
@@ -137,14 +140,14 @@ namespace _Project.Scripts.Editor
                     }
                 }
 
-                foreach (var job in jobs)
+                /*foreach (var job in jobs)
                 {
                     var serialized = new SerializedObject(job.Asset);
                     serialized.FindProperty("requiredMinGold").intValue = job.Gold;
                     serialized.FindProperty("requiredItem").objectReferenceValue =
                         job.ItemId.Length == 0 ? null : assets[job.ItemId];
                     serialized.ApplyModifiedPropertiesWithoutUndo();
-                }
+                }*/
 
                 AssetDatabase.SaveAssets();
                 Debug.Log($"[ItemDataImporter] Created {created} items, updated {items.Count - created} items and {jobs.Count} jobs.");

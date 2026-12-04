@@ -12,7 +12,7 @@ namespace _Project.Scripts.Ui
         [SerializeField] private TextMeshProUGUI txtRevenue;
         [SerializeField] private TextMeshProUGUI txtRating;
 
-        public void SetData(DayHistoryRecord record)
+        public void SetData(Player_DayHistory record)
         {
             if (txtDay != null) txtDay.text = $"Ngày {record.dayIndex}";
             if (txtJobs != null) txtJobs.text = record.jobsCompleted.ToString();
@@ -22,7 +22,7 @@ namespace _Project.Scripts.Ui
 
         public void SetData(int day, int jobs, int revenue, float rating)
         {
-            SetData(new DayHistoryRecord(day, jobs, revenue, rating));
+            SetData(new Player_DayHistory(day, jobs, revenue, rating));
         }
     }
 }

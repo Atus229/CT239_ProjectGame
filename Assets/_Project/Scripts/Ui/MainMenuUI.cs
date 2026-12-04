@@ -5,6 +5,9 @@ using UnityEngine.SceneManagement;
 
 namespace _Project.Scripts.Ui
 {
+    /// <summary>
+    /// Điều khiển màn hình Menu chính: Chơi mới, Tiếp tục từ save, mở Cài đặt và Thoát game.
+    /// </summary>
     public class MainMenuUI : MonoBehaviour
     {
         [Header("Menu Buttons")] [SerializeField]
@@ -103,8 +106,6 @@ namespace _Project.Scripts.Ui
 
         private void ExecuteExit()
         {
-            Debug.Log("[MainMenuUI] Đang thoát trò chơi...");
-
             #if UNITY_EDITOR
             UnityEditor.EditorApplication.isPlaying = false;
             #else

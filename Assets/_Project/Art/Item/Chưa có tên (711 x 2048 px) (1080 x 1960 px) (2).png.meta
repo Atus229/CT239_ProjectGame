@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 34bc44eafb19ee0439f575602572bbbb
+guid: f8e42e08956697f408e6c226eda67939
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1847396364811023608
-    second: hospital_decor_vending_machine_blank_01_0
+      213: 8679174516957183397
+    second: "Ch\u01B0a c\xF3 t\xEAn (711 x 2048 px) (1080 x 1960 px) (2)_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -48,7 +48,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -109,27 +109,40 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: hospital_decor_vending_machine_blank_01_0
+      name: Bon rua chen
       rect:
         serializedVersion: 2
-        x: 15
-        y: 15
-        width: 126
-        height: 186
+        x: 211
+        y: 694
+        width: 658
+        height: 507
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8f4b8e3b43543a910800000000000000
-      internalID: 1847396364811023608
+      spriteID: 5adfada2d3f927870800000000000000
+      internalID: 8679174516957183397
       vertices: []
       indices: 
       edges: []
@@ -138,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9af0a6f6298e87e4fb25712dd8ca17c2
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      hospital_decor_vending_machine_blank_01_0: 1847396364811023608
+      Bon rua chen: 8679174516957183397
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
