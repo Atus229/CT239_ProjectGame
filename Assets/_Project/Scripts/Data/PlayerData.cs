@@ -8,6 +8,7 @@ namespace _Project.Scripts.Data
     {
         public int currentDayIndex;
         public int playerGold;
+		public int totalReputationStars;
         public List<int> unlockedUpgradeIDs;
         public List<Player_Upgrade> playerUpgrades;
         

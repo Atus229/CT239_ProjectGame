@@ -51,6 +51,7 @@ namespace _Project.Scripts.Managers
             {
                 currentDayIndex = Mathf.Clamp(day.CurrentDayIndex + 1, 1, 7),
                 playerGold = day.PlayerGold,
+                totalReputationStars = day.TotalReputationStars,
                 unlockedUpgradeIDs = new List<int>(),
                 playerUpgrades = upgrades.ExportPlayerUpgrades(),
                 
@@ -114,7 +115,7 @@ namespace _Project.Scripts.Managers
             snapshot.playerUpgrades.RemoveAll(record => upgrades.GetUpgradeData(record.UpgradeID) == null);
             upgrades.ImportPlayerUpgrades(snapshot.playerUpgrades);
             GridManager.Instance?.RestoreVehicleCapacity(upgrades.GetBonusGridColumns());
-            day.RestoreProgress(snapshot.currentDayIndex, snapshot.playerGold, snapshot.daysHistory);
+            day.RestoreProgress(snapshot.currentDayIndex, snapshot.playerGold, snapshot.daysHistory,snapshot.totalReputationStars);
             return true;
         }
         
@@ -152,7 +153,7 @@ namespace _Project.Scripts.Managers
 
             var snapshot = JsonUtility.FromJson<PlayerData>(json);
             if (snapshot == null || snapshot.currentDayIndex < 1 || snapshot.currentDayIndex == int.MaxValue ||
-                snapshot.playerGold < 0 || snapshot.playerUpgrades == null || snapshot.unlockedUpgradeIDs == null)
+                snapshot.playerGold < 0 || snapshot.totalReputationStars < 0 || snapshot.playerUpgrades == null || snapshot.unlockedUpgradeIDs == null)
                 throw new InvalidDataException("Thiếu dữ liệu bắt buộc hoặc giá trị không hợp lệ.");
 
             var ids = new HashSet<int>();

@@ -15,7 +15,7 @@ MonoBehaviour:
   upgradeID: 4
   upgradeName: 
   upgradeType: LateGraceBuffer
-  baseCost: 300
+  baseCost: 9999
   costGrowth: 2
   maxLevel: 2
   baseEffectValue: 5

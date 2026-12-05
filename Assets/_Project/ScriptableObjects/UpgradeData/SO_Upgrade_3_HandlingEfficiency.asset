@@ -15,7 +15,7 @@ MonoBehaviour:
   upgradeID: 3
   upgradeName: 
   upgradeType: HandlingEfficiency
-  baseCost: 200
+  baseCost: 9999
   costGrowth: 2.25
   maxLevel: 2
   baseEffectValue: 0.1

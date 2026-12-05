@@ -107,9 +107,10 @@ namespace _Project.Scripts.Core
             if (Instance == this) Instance = null;
         }
 
-        internal void RestoreProgress(int dayIndex, int gold, List<Player_DayHistory> history = null)
+        internal void RestoreProgress(int dayIndex, int gold, List<Player_DayHistory> history = null, int reputationStars = 0)
         {
             PlayerGold = gold;
+            totalReputationStars = Mathf.Max(0, reputationStars);
             bonusTimeBudgetFromUpgrade = UpgradeManager.Instance.GetBonusDayTimeBudget();
             dayIndex = Mathf.Clamp(dayIndex, 1, 7);
 
